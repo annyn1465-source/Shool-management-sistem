@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Management System </title>
+
+        <!-- Google Fonts -->
+        <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Biblioteca de ícones -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Seu CSS -->
+    <link rel="stylesheet"
+     href="../web/css/style.css">
+</head>
+<body>
+    <!-- HEADER - Cabeçalho da página -->
+   <div class="container">
+
+    <header id="header" class="header">
+        <section class="logo"> 
+            <img src="../web/assets/images/logo-layout-html.png" alt="Logo do School Management System">
+            <article class="header-title">
+                <h1>SMS</h1>
+                <p>School Management System</p>
+            </article>
+        </section>
+        <section class="user-profile">
+            <i class="fa-solid fa-user"></i>
+            <article>
+                <span>Bem-vindo(a), </span>
+                <h3>Administrador</h3>
+            </article>
+        </section>
+    </header>
+
+
+    <nav id="navbar" class="navbar">
+      <ul class="menu">
+        <li class="menu-item">
+            <button class="button" onclick="showstudents()">Dashboard</button>
+        </li>
+        <li class="menu-item">Alunos</li>
+        <li class="menu-item">Professores</li>
+        <li class="menu-item">Relatórios</li>
+        <li class="menu-item">Configurações</li>
+      </ul>
+    </nav>
+
+    
+
+    <main id="main" class="main">
+        <aside  id="sidebar" class="sidebar">  <!-- menu lateral -->
+            <ul class="menu">
+                <li class="menu-item">
+                    <button class="button" onclick="showStudents()"> 
+                        <i class="fa-solid fa-house"></i>  
+                        Dashboard</button>
+                </li>
+                <li class="menu-item"> 
+                    <i class="fa-solid fa-users"></i> 
+                    Alunos</li>
+                <li class="menu-item">
+                    <i class="fa-solid fa-chalkboard-user"></i>  
+                    Professores</li>
+                <li class="menu-item">
+                    <i class="fa-solid fa-users-rectangle"></i> 
+                    Turmas</li>
+                <li class="menu-item">
+                    <i class="fa-solid fa-book"></i>  
+                    Disciplinas</li>
+                <li class="menu-item">
+                    <i class="fa-solid fa-calendar-check"></i>  
+                    Faltas</li>
+                <li class="menu-item">
+                    <i class="fa-solid fa-chart-column"></i>  
+                    Relatórios</li>
+                <li class="menu-item">
+                    <i class="fa-solid fa-calendar"></i>  
+                    Calendário</li>
+                <li class="menu-item">
+                    <i class="fa-solid fa-gear"></i>  
+                    Configurações</li>
+              </ul>
+        </aside>
+        <section  id="content"  class="content">   <!-- dashboard -->
+            <h2>DASHBOARD</h2>
+            <p>Visão geral do sistema </p>
+        <div class="cards"> <!-- Cards, os 4 de cima -->
+
+            <div class="card">
+                <div class="card-title">
+                    <i class="fa-solid fa-users"></i>
+                     <h3>128</h3>
+                </div>
+                <div class="card-content">
+                    <p>Total de Alunos</p>
+                    <button class="button" onclick="listStudents()">Ver detalhes</button>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-title">
+                    <i class="fa-solid fa-chalkboard-user"></i>   
+                  <h3>24</h3>
+                </div>
+                <div class="card-content">
+                    <p>Professores</p>
+                    <button class="button" onclick="listStudents()">Ver detalhes</button>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-title">
+                    <i class="fa-solid fa-users-rectangle"></i>
+                    <h3>15</h3>
+                </div>
+                <div class="card-content">
+                    <p>Turmas Ativas</p>
+                    <button class="button" onclick="listStudents()">Ver detalhes</button>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-title">
+                    <i class="fa-solid fa-chart-column"></i>
+                    <h3>92%</h3>
+                </div>
+                <div class="card-content">
+                    <p>Taxa de Frequência</p>
+                    <button class="button" onclick="listStudents()">Ver detalhes</button>
+                </div>
+            </div>
+            
+        </div>
+        <!-- CARDS DE BAIXO -->
+            <div class="activities">
+                <h3>Atividades Recentes</h3>
+            </div>
+            
+            <div class="notices">
+                <h3>Avisos Importantes</h3>
+            </div>
+        </section>
+    </main>
+</div>
+
+
+    <!-- FOOTER - Rodapé -->
+    <footer id="footer" class="footer">
+        <section>
+            <img src="../web/assets/images/logo-footer.png" alt="logo do rodapé">
+            <h4>Kaizen Software Labs</h4>
+            <p>Desenvolvemos soluções para educação.</p>
+        </section>
+        <section>
+            <h4>School Management System</h4>
+            <p>&copy; Versão Web 1.0.0</p>
+    </section>
+    <section> <!-- acesso das redes sociais -->
+        <h4>Siga-nos</h4>
+        <ul class="menu"> 
+            <li class="menu-item"> 
+                <a href="https://www.instagram.com" target="_blank"> <i class="fa-brands fa-instagram"></i></a><!--pra acessar o instagram da escola -->
+            </li>
+            <li class="menu-item"> 
+                <a href="https://www.facebook.com" target="_blank"> <i class="fa-brands fa-facebook"></i>  </a><!--para acessar o facebook da escola -->
+            </li>
+            <li class="menu-item"> 
+                <a href="https://www.tiktok.com" target="_blank"> <i class="fa-brands fa-tiktok"></i></a><!-- para acessar o tiktok da escola -->
+            </li>
+        </ul>
+    </section>
+    </footer>
+ <script src="../web/js/app.js"></script>
+</body>
+</html> 
