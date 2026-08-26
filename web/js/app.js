@@ -1,8 +1,116 @@
-/* School Management System - app.js */
+import students from "../../src/data/studentsData.js";
+import teachers from "../../src/data/teacherData.js";
+
+/*------------------Elementos por id ----------------------*/
+const buttonStudents =  document.getElementById("buttonStudents"); 
+
+
+function setMessage(element, message, type = "success") {
+
+    if (!element) return;
+
+    element.className = `message ${type}`;
+    element.textContent = message;
+
+}
+
+
+function registerStudentFromWeb(name, registrationNumber, average) {
+
+    const student = createStudent(
+        name,
+        registrationNumber,
+        average
+    );
+
+    console.log("Aluno cadastrado:", student);
+
+    return student;
+
+}
+
+
+async function searchStudentFromWeb(registrationNumber) {
+
+    console.log("Consultando aluno:", registrationNumber);
+
+    const student = await searchStudent(registrationNumber);
+
+    console.log("Aluno encontrado:", student);
+
+    return student;
+
+}
+
+
+function registerTeacherFromWeb(name, subject) {
+
+    const teacher = createTeacher(name, subject);
+
+    console.log("Professor cadastrado:", teacher);
+
+    return teacher;
+
+}
+
+
+function registerAbsenceFromWeb(registrationNumber) {
+
+    addAbsence(registrationNumber);
+
+    console.log(
+        "Falta registrada para a matrícula:",
+        registrationNumber
+    );
+
+}
+
+
+function getAbsenceFromWeb(registrationNumber) {
+
+    const total = getAbsence(registrationNumber);
+
+    console.log(
+        "Faltas do aluno:",
+        total
+    );
+
+    return total;
+
+}
+
+
+function getStatisticsFromWeb() {
+
+    const statistics = getStatistics();
+
+    console.log(
+        "Estatísticas:",
+        statistics
+    );
+
+    return statistics;
+
+}
+
+
+function getTotalAbsencesFromWeb() {
+
+    const total = getTotalAbsences();
+
+    console.log(
+        "Total de faltas:",
+        total
+    );
+
+    return total;
+
+}
+/* School Management System - app.js/ parte do web ... */
 
 const content = document.getElementById("content");
 
-const menuItems = document.querySelectorAll(
+const menuItems = document.getElementsByClassName(
     ".sidebar .menu-item, .navbar .menu-item"
 );
 
@@ -129,6 +237,10 @@ function showStudents() {
             </button>
         </div>
     `;
+}
+
+function showStudents2(){
+   alert("Botao funcionando");
 }
 
 
@@ -303,13 +415,24 @@ function setupNavigation() {
 }
 
 
+/* eentos dom addEventListener */
+buttonStudents.addEventListener("click", showStudents2);
+
+
+
+
+
+
 document.addEventListener("DOMContentLoaded", () => {
+   setupNavigation();
+   navigateTo("dashboard");
 
-    setupNavigation();
-    navigateTo("dashboard");
-
-    console.log("School Management System iniciado!");
-
+   console.log("School Management System iniciado!");
 });
 
+window.listStudents = listStudents;
+window.showTeachers = showTeachers;
+window.showClasses = showClasses;
+window.showReports = showReports;
+window.navigateTo = navigateTo;
 

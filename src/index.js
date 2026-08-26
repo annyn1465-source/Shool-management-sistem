@@ -3,40 +3,40 @@ import {
     showMenu,
     finishSystem,
     showBootMessage
-} from "./src/views/display.js";
+} from "./views/display.js";
 
 import {
     ask,
     pause
-} from "./src/utils/input.js";
+} from "./utils/input.js";
 
 import {
     loadDevelopmentData
-} from "./src/data/seed.js";
+} from "./data/seed.js";
 
 import {
     registerStudent,
     listStudents
-} from "./src/services/studentSev.js";
+} from "./services/studentSev.js";
 
 import {
     registerTeacher,
     listTeachers
-} from "./src/services/teacherServ.js";
+} from "./services/teacherServ.js";
 
 import {
     registerAbsence,
     showAbsences
-} from "./src/services/absencesServ.js";
+} from "./services/absencesServ.js";
 
 import {
     showStatistics
-} from "./src/services/statistics.js";
+} from "./services/statistics.js";
 
 import {
     searchStudent,
     demonstrateAsyncAwait
-} from "./src/services/promices.js";
+} from "./services/promices.js";
 
 // APPLICATION
 
