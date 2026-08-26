@@ -45,7 +45,7 @@ Body
 
 body {
 
-   font-family: Arial, Helvetica, sans-serif;
+   font-family: 'Poppins', sans-serif;
 
    background: var(--background-color);
 
@@ -399,11 +399,8 @@ Content
 
 
 .content > p {
-
    margin-bottom: 20px;
-
    color: var(--secondary-color);
-
 }
 
 

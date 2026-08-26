@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"path": "../../../atividades"
+		},
+		{
+			"path": "../../../abalo"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "school-management-system"
+	}
+}
